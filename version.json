@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 2,
-  "latestVersionName": "0.2.0",
-  "apkUrl": "https://github.com/ram-gabani/ArenaShooter3D-Releases/releases/download/V0.2/ANDROID2.apk",
+  "latestVersionCode": 3,
+  "latestVersionName": "0.3.0",
+  "apkUrl": "https://github.com/ram-gabani/ArenaShooter3D-Releases/releases/download/V0.3/ANDROID3.apk",
   "releaseNotes": "Initial Battle Royale, StrikeSquad, and ZombieWave Android release.",
   "forceUpdate": false
 }
